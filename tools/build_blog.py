@@ -101,12 +101,11 @@ ARTICULOS = [{
 <p>Pierde el miedo a hacer los números, y pierde también el miedo a descartar las opciones que no dan, aunque ya te imagines viviendo en ellas. La casa de tus sueños no necesariamente es una buena inversión.</p>
 """},
 {
- "borrador": True,
  "slug": "que-necesita-tu-apartamento-para-airbnb",
  "titulo": "Qué necesita un apartamento para funcionar en Airbnb: lo que aprendí empezando",
  "seo_title": "Qué necesita tu apartamento para Airbnb en El Salvador | Christian Leonés",
  "desc": "Si estás pensando en poner tu apartamento en Airbnb en El Salvador, esto es lo que de verdad importa (y en qué no gastar), contado desde mi experiencia.",
- "fecha": "2026-11-12", "fecha_txt": "12 de noviembre de 2026", "lectura": "6 min",
+ "fecha": "2026-12-15", "fecha_txt": "15 de diciembre de 2026", "lectura": "6 min",
  "portada": "caso-1.jpg",
  "lead": "En 2022 tenía un apartamento de dos habitaciones en la Masferrer alquilado en $750 al mes. Decidí probar con Airbnb sin saber muy bien lo que estaba haciendo. Ese primer año facturó $29,036. No fue suerte, pero tampoco fue genialidad: fueron muchos ajustes pequeños, casi todos aprendidos leyendo reseñas. Si estás pensando en empezar, esto es lo que me hubiera gustado que alguien me dijera.",
  "cuerpo": """

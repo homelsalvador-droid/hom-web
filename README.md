@@ -19,3 +19,6 @@ También hay que cambiar:
     python3 tools/build_en.py
 
 Si cambiaste un texto, agrega su traducción en `tools/build_en.py` (lista `PARES`). El script avisa qué textos no encontró.
+
+## Páginas por zona
+`escalon/` se genera con `tools/build_escalon.py`. `san-benito/` y `antiguo-cuscatlan/` se generan con `tools/build_zonas.py` (para agregar otra zona, añade un dict a `ZONAS`). Si agregas una zona, súmala también a `sitemap.xml` y al enlace "Por zona" del mapa en `index.html` y `en/index.html`.
