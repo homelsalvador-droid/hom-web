@@ -73,7 +73,9 @@ html = f"""<!doctype html>
 <meta property="og:image" content="https://homlatam.com/img/og-image.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../img/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/img/marca/favicon.svg">
+<link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.png">
 {gtag}<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 {style}
 </head><body>
