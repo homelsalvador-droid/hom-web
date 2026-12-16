@@ -7,26 +7,26 @@ def cut(a, b, s=src):
 
 style = cut("<style>", "</style>").replace("url(img/","url(../img/") + """
 .zstats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
-.zstats div{background:#fff;border:1px solid var(--line,#e4ddd0);border-radius:14px;padding:22px}
-.zstats b{display:block;font-size:2rem;line-height:1.1}
-.zstats span{color:var(--muted,#6f6863);font-size:.95rem}
+.zstats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.zstats b{display:block;font-family:var(--display);font-weight:600;font-size:2.2rem;line-height:1.1}
+.zstats span{color:var(--muted);font-size:.95rem}
 .zcmp{margin-top:28px;display:grid;gap:14px;max-width:760px}
 .zbar{display:grid;grid-template-columns:200px 1fr;align-items:center;gap:14px}
-.zbar i{display:block;height:34px;border-radius:8px;background:#e4ddd0;position:relative}
-.zbar i.o{background:var(--orange,#ec5028)}
-.zbar i em{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-style:normal;font-weight:700;font-size:.95rem;color:#181413}
+.zbar i{display:block;height:34px;border-radius:8px;background:var(--line);position:relative}
+.zbar i.o{background:var(--navy)}
+.zbar i em{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-style:normal;font-weight:700;font-size:.95rem;color:var(--navy)}
 .zbar i.o em{color:#fff}
-.zsrc{color:var(--muted,#6f6863);font-size:.85rem;margin-top:14px}
+.zsrc{color:var(--muted);font-size:.85rem;margin-top:14px}
 .ztab{overflow-x:auto;margin-top:22px}
-.ztab table{border-collapse:collapse;width:100%;min-width:560px;background:#fff;border:1px solid var(--line,#e4ddd0);border-radius:14px;overflow:hidden}
-.ztab th,.ztab td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line,#e4ddd0)}
-.ztab th{font-size:.85rem;color:var(--muted,#6f6863);font-weight:600}
-.ztab tr.us td{background:#181413;color:#fff;font-weight:700}
-.ztab tr.us td:last-child{color:var(--orange,#ec5028)}
-.zfair{margin-top:22px;background:#fff;border-left:4px solid var(--orange,#ec5028);padding:18px 22px;border-radius:0 12px 12px 0;max-width:820px;font-size:1.05rem}
+.ztab table{border-collapse:collapse;width:100%;min-width:560px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ztab th,.ztab td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
+.ztab th{font-size:.85rem;color:var(--muted);font-weight:600}
+.ztab tr.us td{background:var(--navy);color:#fff;font-weight:700}
+.ztab tr.us td:last-child{color:var(--azul-claro)}
+.zfair{margin-top:22px;background:#fff;padding:18px 22px;border-radius:12px;max-width:820px;font-size:1.05rem}
 .zhero{padding:80px 96px 20px;max-width:1100px}
-@media(max-width:1100px){.zfair{margin-top:22px;background:#fff;border-left:4px solid var(--orange,#ec5028);padding:18px 22px;border-radius:0 12px 12px 0;max-width:820px;font-size:1.05rem}
-.zhero{padding-left:32px;padding-right:32px}}\n@media(max-width:760px){.zfair{margin-top:22px;background:#fff;border-left:4px solid var(--orange,#ec5028);padding:18px 22px;border-radius:0 12px 12px 0;max-width:820px;font-size:1.05rem}
+@media(max-width:1100px){.zfair{margin-top:22px;background:#fff;padding:18px 22px;border-radius:12px;max-width:820px;font-size:1.05rem}
+.zhero{padding-left:32px;padding-right:32px}}\n@media(max-width:760px){.zfair{margin-top:22px;background:#fff;padding:18px 22px;border-radius:12px;max-width:820px;font-size:1.05rem}
 .zhero{padding:48px 16px 0}.zhero h1{font-size:34px}}
 .zhero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;margin:10px 0 18px}
 .zhero p{font-size:1.15rem;max-width:640px}
@@ -65,7 +65,7 @@ html = f"""<!doctype html>
 <title>Administración de Airbnb en Colonia Escalón | hōm</title>
 <meta name="description" content="Administramos tu apartamento en Airbnb en la Colonia Escalón. Un Airbnb promedio en la Escalón factura entre $10,000 y $17,000 al año; nuestros apartamentos en la zona facturan más de $28,000. Análisis gratis.">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#181413">
+<meta name="theme-color" content="#011D32">
 <link rel="canonical" href="{URL}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_SV">
@@ -83,7 +83,7 @@ html = f"""<!doctype html>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4369760116620796&amp;ev=PageView&amp;noscript=1"></noscript>
 
 <nav>
-  <a href="/"><img src="../img/logo-claro-sm.png" alt="hōm property management" width="140" height="38"></a>
+  <a href="/"><img src="../img/marca/hom-logo-completo-crema.svg" alt="hōm property management" width="151" height="42"></a>
   <div class="links"><a href="/#como">Cómo funciona</a><a href="#mercado">Mercado</a><a href="#resultados">Resultados</a><a href="/#planes">Planes</a></div>
   <div class="nav-r"><a class="btn wa" data-msg="Hola, tengo una propiedad en la Escalón y quiero mi análisis gratis.">Análisis gratis</a></div>
 </nav>
@@ -97,7 +97,6 @@ html = f"""<!doctype html>
 
 <section id="mercado">
   <div class="head">
-    <div class="eyebrow">El mercado en la Escalón</div>
     <h2>Cuánto factura un Airbnb en la Escalón<span class="dot">.</span></h2>
     <p>Datos de AirDNA de los últimos 12 meses. La demanda es alta y estable; la diferencia la hace cómo se gestiona cada anuncio.</p>
   </div>
@@ -120,7 +119,7 @@ html = f"""<!doctype html>
       <tr class="us"><td>Panorama 306, gestionado por hōm</td><td>4.9 ★</td><td>$105</td><td>72%</td><td>$27,000</td></tr>
     </tbody>
   </table></div>
-  <p class="zfair"><b>La comparación más justa:</b> un apartamento promedio de 2 habitaciones en Masferrer Norte factura <b>$16,434</b> al año. Masferrer 705, también de 2 habitaciones y en la misma zona, factura <b>$23,000</b> con hōm según la misma medición de AirDNA: <b style="color:var(--orange,#ec5028)">40% más</b>, con una tarifa por noche 31% más alta y más ocupación.</p>
+  <p class="zfair"><b>La comparación más justa:</b> un apartamento promedio de 2 habitaciones en Masferrer Norte factura <b>$16,434</b> al año. Masferrer 705, también de 2 habitaciones y en la misma zona, factura <b>$23,000</b> con hōm según la misma medición de AirDNA: <b>40% más</b>, con una tarifa por noche 31% más alta y más ocupación.</p>
   <div class="zcmp" role="img" aria-label="Comparación de facturación anual: promedio de Escalón Alta, la sub-zona más alta, $16,648; Panorama 306 con hōm $28,200; Masferrer 705 con hōm $29,036">
     <div class="zbar"><span>Promedio Escalón Alta</span><i style="width:57%"><em>$16,648</em></i></div>
     <div class="zbar"><span>Panorama 306 con hōm</span><i class="o" style="width:97%"><em>$28,200</em></i></div>
@@ -131,7 +130,6 @@ html = f"""<!doctype html>
 
 <section class="cases" id="resultados">
   <div class="head">
-    <div class="eyebrow">Resultados en la Escalón</div>
     <h2>Antes y después de hōm<span class="dot">.</span></h2>
   </div>
   {cases}
@@ -139,7 +137,6 @@ html = f"""<!doctype html>
 
 <section style="padding-top:0" id="mapa">
   <div class="head">
-    <div class="eyebrow">Dónde operamos</div>
     <h2>Ya tenemos equipo en tu edificio o a pocas cuadras<span class="dot">.</span></h2>
   </div>
   <div class="map-wrap">
@@ -160,7 +157,7 @@ html = f"""<!doctype html>
 {final}
 {footer}
 
-<a class="wa-float wa" data-msg="Hola, tengo una propiedad en la Escalón y quiero información.">WhatsApp</a>
+<a class="wa-float wa" data-msg="Hola, tengo una propiedad en la Escalón y quiero información."><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2s.2-1.1.1-1.2z"/></svg>WhatsApp</a>
 
 {mainjs}
 
