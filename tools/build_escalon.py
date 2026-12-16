@@ -61,7 +61,7 @@ html = f"""<!doctype html>
 <html lang="es-SV"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Administración de Airbnb en Colonia Escalón | hōm</title>
-<meta name="description" content="Administramos tu apartamento en Airbnb en la Colonia Escalón. Un Airbnb promedio en la Escalón factura entre $10,000 y $17,000 al año; nuestros apartamentos en la zona facturan más de $28,000. Análisis gratis.">
+<meta name="description" content="Administración de Airbnb en la Colonia Escalón. Un Airbnb promedio ahí factura $10–17k al año; los nuestros, más de $28,000. Análisis gratis.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#011D32">
 <link rel="canonical" href="{URL}">

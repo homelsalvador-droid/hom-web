@@ -66,6 +66,7 @@
 .hero__copy { grid-column: 1 / span 8; display: grid; gap: var(--space-lg); }
 .hero h1 { max-width: 14ch; font-size: clamp(3rem, 5vw + 1rem, 6rem); line-height: 1; letter-spacing: -0.025em; color: var(--color-field-ink); }
 .hero h1 .dot { color: var(--color-accent); }
+.hero h1 .hero__kicker { display: block; margin-bottom: 0.9rem; font-family: var(--font-body, inherit); font-size: clamp(0.8rem, 0.4vw + 0.7rem, 1rem); font-weight: 600; letter-spacing: 0.12em; line-height: 1.3; text-transform: uppercase; }
 .hero .lead { max-width: 34ch; color: var(--color-field-ink); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xs); }
 .hero__caption { grid-column: 9 / span 4; justify-self: end; max-width: 30ch; font-size: var(--text-sm); color: var(--color-field-ink); text-align: right; }
