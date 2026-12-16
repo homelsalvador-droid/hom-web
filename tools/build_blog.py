@@ -1,3 +1,4 @@
+import sys; sys.exit("Desactivado: desde la web 2026, index.html y en/index.html se editan a mano y ya no sirven de plantilla. Correr este script dañaría el sitio.")
 """Genera el blog (blog/index.html y blog/<slug>/index.html) reutilizando estilos y scripts de index.html.
 Para agregar un artículo: añade un dict a ARTICULOS y corre python3 tools/build_blog.py."""
 import pathlib, json, html as H

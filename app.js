@@ -4,6 +4,31 @@
   var EN = doc.lang.indexOf('en') === 0;
   var WA = '50379281377';
 
+  // Medición (Google Analytics y píxel de Meta, cargados en el <head>)
+  function medir(evento, datos) {
+    try {
+      if (window.gtag) gtag('event', evento, datos || {});
+      if (window.fbq) fbq('track', evento === 'generate_lead' ? 'Lead' : 'Contact', datos || {});
+    } catch (e) {}
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me/"]');
+    if (a) medir('whatsapp_click', { link_text: (a.textContent || a.getAttribute('aria-label') || '').trim().slice(0, 60) });
+  });
+
+  // Copia de cada formulario por correo (Web3Forms), además de abrir WhatsApp
+  var WEB3FORMS_KEY = 'af8211e0-fdb3-4dc1-abfa-46be35d38538';
+  function enviarCorreo(form, formName) {
+    try {
+      var fd = new FormData(form);
+      fd.append('access_key', WEB3FORMS_KEY);
+      fd.append('subject', 'hōm web: ' + formName);
+      fd.append('from_name', 'Web hōm');
+      fd.append('idioma', EN ? 'Inglés' : 'Español');
+      fetch('https://api.web3forms.com/submit', { method: 'POST', body: fd, keepalive: true }).catch(function () {});
+    } catch (e) {}
+  }
+
   function wa(text) {
     return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
   }
@@ -84,6 +109,8 @@
         if (val(form, 'mensaje')) parts.push(val(form, 'mensaje'));
       }
       window.open(wa(parts.join('\n')), '_blank', 'noopener');
+      enviarCorreo(form, EN ? 'Owner enquiry (EN)' : 'Propietario interesado');
+      medir('generate_lead', { form_name: EN ? 'analysis_en' : 'analisis' });
     });
     form.addEventListener('input', function (e) {
       if (e.target.getAttribute('aria-invalid') === 'true' && e.target.value.trim()) setError(form, e.target.name, '');

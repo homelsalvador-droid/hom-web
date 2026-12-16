@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import sys; sys.exit("Desactivado: desde la web 2026, index.html y en/index.html se editan a mano y ya no sirven de plantilla. Correr este script dañaría el sitio.")
 """Genera en/index.html (versión en inglés) a partir de index.html.
 
 Uso:  python3 tools/build_en.py
