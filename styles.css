@@ -170,8 +170,9 @@
 .plans td.num b { font-variant-numeric: tabular-nums; font-family: var(--font-display); font-weight: 700; font-size: var(--text-2xl); color: var(--color-ink); }
 .plans td:last-child { color: var(--color-ink-2); padding-right: 0; }
 .plans__foot { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-md); margin-top: var(--space-lg); }
+.plans__foot p { font-size: var(--text-md); line-height: 1.55; color: var(--color-ink-2); max-width: 60ch; }
 .plans__foot p:first-child { grid-column: 1 / span 6; }
-.plans__foot .fine { grid-column: 8 / span 5; }
+.plans__foot .fine { grid-column: 7 / span 6; }
 .fixed { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-2xl); align-items: center; }
 .fixed__copy { grid-column: 1 / span 5; display: grid; gap: var(--space-lg); justify-items: start; }
 .fixed__copy h3 { font-size: var(--text-section); max-width: 14ch; }
@@ -234,16 +235,16 @@
 .final .fine { color: var(--color-field-muted); }
 
 /* ---------- footer: statement on the brand pattern ---------- */
-.foot { padding-block: var(--space-3xl) var(--space-xl); border-top: 1px solid var(--color-field-rule); background: linear-gradient(color-mix(in oklab, var(--color-field) 94%, transparent), color-mix(in oklab, var(--color-field) 94%, transparent)), var(--color-field) url("img/hom-patron-navy.jpg") center top / 1400px auto repeat; color: var(--color-field-ink); }
-.foot__statement { display: grid; gap: var(--space-xl); justify-items: start; }
-.foot__statement img { width: 240px; height: auto; }
-.foot__line { font-family: var(--font-display); font-weight: 700; font-size: var(--text-display-s); line-height: 1.02; letter-spacing: -0.02em; max-width: 16ch; }
-.foot__links { display: flex; flex-wrap: wrap; gap: var(--space-xl) var(--space-3xl); margin-top: var(--space-2xl); }
-.foot__links ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2xs); }
+.foot { padding-block: var(--space-2xl) var(--space-lg); border-top: 1px solid var(--color-field-rule); background: linear-gradient(color-mix(in oklab, var(--color-field) 94%, transparent), color-mix(in oklab, var(--color-field) 94%, transparent)), var(--color-field) url("img/hom-patron-navy.jpg") center top / 1400px auto repeat; color: var(--color-field-ink); }
+.foot__statement { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-lg) var(--space-xl); }
+.foot__statement img { width: 176px; height: auto; }
+.foot__line { font-family: var(--font-display); font-weight: 700; font-size: var(--text-2xl); line-height: 1.1; letter-spacing: -0.015em; }
+.foot__links { display: grid; gap: var(--space-2xs); margin-top: var(--space-xl); padding-top: var(--space-md); border-top: 1px solid var(--color-field-rule); }
+.foot__links ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--space-xl); }
 .foot__links a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; white-space: nowrap; }
 .foot__links a:hover { text-decoration: underline; }
 .foot__links a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-.foot__legal { margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: 1px solid var(--color-field-rule); font-size: var(--text-sm); color: var(--color-field-muted); }
+.foot__legal { margin-top: var(--space-md); padding-top: var(--space-md); border-top: 1px solid var(--color-field-rule); font-size: var(--text-sm); color: var(--color-field-muted); }
 
 /* ---------- floating WhatsApp ---------- */
 .wa-float { position: fixed; right: var(--space-lg); bottom: var(--space-lg); z-index: var(--z-sticky); display: grid; place-items: center; width: 60px; height: 60px; border-radius: 50%; background: var(--color-paper); outline: 1px solid var(--color-rule); outline-offset: -1px; transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out); }
@@ -288,6 +289,7 @@
   .plans tbody tr > * + * { margin-top: var(--space-xs); }
 }
 @media (max-width: 40rem) {
+  .foot__links ul { column-gap: var(--space-lg); }
   .pill { gap: var(--space-sm); padding-left: var(--space-md); }
   .bento { grid-template-columns: minmax(0, 1fr); }
   .tile--well, .tile--well:nth-child(2), .tile--field, .tile--line { grid-column: 1 / -1; min-height: 0; }
