@@ -16,6 +16,20 @@
     if (a) medir('whatsapp_click', { link_text: (a.textContent || a.getAttribute('aria-label') || '').trim().slice(0, 60) });
   });
 
+  // Origen de la visita (utm_* y referrer), guardado al entrar para adjuntarlo al correo del lead
+  var ORIGEN = {};
+  try {
+    var q = new URLSearchParams(location.search);
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
+      if (q.get(k)) ORIGEN[k] = q.get(k).slice(0, 100);
+    });
+    if (Object.keys(ORIGEN).length) sessionStorage.setItem('hom_origen', JSON.stringify(ORIGEN));
+    else ORIGEN = JSON.parse(sessionStorage.getItem('hom_origen') || '{}');
+    if (!ORIGEN.utm_source && document.referrer && document.referrer.indexOf(location.host) === -1) {
+      ORIGEN.referrer = document.referrer.slice(0, 200);
+    }
+  } catch (e) {}
+
   // Copia de cada formulario por correo (Web3Forms), además de abrir WhatsApp
   var WEB3FORMS_KEY = 'af8211e0-fdb3-4dc1-abfa-46be35d38538';
   function enviarCorreo(form, formName) {
@@ -25,6 +39,8 @@
       fd.append('subject', 'hōm web: ' + formName);
       fd.append('from_name', 'Web hōm');
       fd.append('idioma', EN ? 'Inglés' : 'Español');
+      fd.append('pagina', location.pathname);
+      Object.keys(ORIGEN).forEach(function (k) { fd.append(k, ORIGEN[k]); });
       fetch('https://api.web3forms.com/submit', { method: 'POST', body: fd, keepalive: true }).catch(function () {});
     } catch (e) {}
   }
