@@ -208,7 +208,9 @@ def page(lang, up, title, desc, url, body, ld, alt_es, alt_en, og_img="https://h
 <meta property="og:description" content="{H.escape(desc)}">
 <meta property="og:image" content="{og_img}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{up}img/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/img/marca/favicon.svg">
+<link rel="apple-touch-icon" href="/img/marca/apple-touch-icon.png">
 {P['gtag']}<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 {f(P['style'])}
 </head><body>
