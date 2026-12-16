@@ -517,6 +517,7 @@ document.querySelectorAll("form[data-form]").forEach(f=>{
     const btn=f.querySelector("button[type=submit]"),msg=f.querySelector(".msg"),txt=btn.textContent;
     const data=Object.fromEntries(new FormData(f));
     if(data._honey)return;delete data._honey;
+    try{const q=new URLSearchParams(location.search);let o={};["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(k=>{if(q.get(k))o[k]=q.get(k).slice(0,100)});if(Object.keys(o).length)sessionStorage.setItem("hom_origen",JSON.stringify(o));else o=JSON.parse(sessionStorage.getItem("hom_origen")||"{}");Object.assign(data,o,{pagina:location.pathname});if(!o.utm_source&&document.referrer&&document.referrer.indexOf(location.host)===-1)data.referrer=document.referrer.slice(0,200)}catch(_){}
     btn.disabled=true;btn.textContent="Enviando...";msg.textContent="";
     const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),12000);
     try{
