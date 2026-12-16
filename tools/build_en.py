@@ -22,7 +22,7 @@ HEAD = [
  ('content="hōm · Tu propiedad puede facturar hasta 3× más"', 'content="hōm · Your property could earn up to 3× more"'),
  ('content="Administración de Airbnb y renta vacacional en El Salvador. 479 reseñas · 4.92 ★. Análisis gratis de tu propiedad."',
   'content="Airbnb and vacation rental management in El Salvador. 479 reviews · 4.92 ★. Free analysis of your property."'),
- ('content="Piscina en la azotea con vista a San Salvador: Ponemos tu propiedad a trabajar en Airbnb"', 'content="Rooftop pool overlooking San Salvador: We put your property to work on Airbnb"'),
+ ('content="Piscina en la azotea con vista a San Salvador: Tu propiedad, nuestro compromiso"', 'content="Rooftop pool overlooking San Salvador: Your property, our commitment"'),
  ('<meta property="og:image" content="https://homlatam.com/img/og-image.jpg">', '<meta property="og:image" content="https://homlatam.com/img/og-image-en.jpg">'),
  ('<meta name="twitter:image" content="https://homlatam.com/img/og-image.jpg">', '<meta name="twitter:image" content="https://homlatam.com/img/og-image-en.jpg">'),
  ('content="hōm · Administración de Airbnb en El Salvador"', 'content="hōm · Airbnb Property Management in El Salvador"'),
@@ -54,7 +54,6 @@ PARES = [
  ('lo que factura el promedio de San Salvador', 'what the average San Salvador listing earns'),
  ('meses de permanencia obligatoria', 'months of mandatory commitment'),
  # como funciona
- ('<div class="eyebrow">Cómo funciona</div>', '<div class="eyebrow">How it works</div>'),
  ('Así ponemos tu propiedad a trabajar en Airbnb<span class="dot">.</span>', 'How we put your property to work on Airbnb<span class="dot">.</span>'),
  ('<h3>Analizamos tu propiedad y te decimos cuánto puede facturar</h3>', '<h3>We analyze your property and tell you how much it can earn</h3>'),
  ('<h3>Te recomendamos mejoras de diseño, amenidades y operación</h3>', '<h3>We recommend design, amenity and operations upgrades</h3>'),
@@ -65,7 +64,6 @@ PARES = [
  ('aria-label="Foto siguiente"', 'aria-label="Next photo"'),
  ('b.setAttribute("aria-label","Foto "+(k+1))', 'b.setAttribute("aria-label","Photo "+(k+1))'),
  # vs
- ('Renta corta vs. renta tradicional', 'Short-term vs. long-term rental'),
  ('¿Airbnb o alquiler mensual? Te lo decimos claro', 'Airbnb or a monthly lease? We tell you straight'),
  ('Las dos opciones tienen ventajas. Esto es lo que cambia para ti como propietario.', 'Both options have advantages. Here is what changes for you as an owner.'),
  ('<div class="h us">Renta corta con hōm</div><div class="h">Renta tradicional</div>', '<div class="h us">Short-term with hōm</div><div class="h">Long-term lease</div>'),
@@ -90,7 +88,6 @@ PARES = [
  ('<b>Somos honestos:</b> si tu propiedad rinde más en renta tradicional, te lo diremos en el análisis gratis.', '<b>We are honest:</b> if your property does better as a long-term rental, we will tell you in the free analysis.'),
  ('>Comparar mi propiedad</a>', '>Compare my property</a>'),
  # galeria
- ('<div class="eyebrow">Nuestras propiedades</div>', '<div class="eyebrow">Our properties</div>'),
  ('Así se ven las propiedades que gestionamos', 'This is what the properties we manage look like'),
  ('alt="Vista del volcán de San Salvador al atardecer desde un apartamento gestionado por hōm"', 'alt="San Salvador volcano at sunset seen from an apartment managed by hōm"'),
  ('alt="Sala con vista al volcán en apartamento de Avitat, Antiguo Cuscatlán"', 'alt="Living room with volcano view in an Avitat apartment, Antiguo Cuscatlán"'),
@@ -102,13 +99,11 @@ PARES = [
  ('alt="Cocina equipada con barra en apartamento de Airbnb"', 'alt="Equipped kitchen with breakfast bar in an Airbnb apartment"'),
  ('alt="Balcón con vista a San Salvador y el volcán"', 'alt="Balcony overlooking San Salvador and the volcano"'),
  # mapa
- ('<div class="eyebrow">Dónde estamos</div>', '<div class="eyebrow">Where we are</div>'),
  ('Ya operamos en los mejores edificios de San Salvador y la costa', 'We already operate in the best buildings in San Salvador and on the coast'),
  ('Si tu propiedad está en uno de estos edificios o cerca, ya tenemos equipo en la zona.', 'If your property is in one of these buildings or nearby, we already have a team in the area.'),
  ('aria-label="Mapa de propiedades gestionadas por hōm"', 'aria-label="Map of properties managed by hōm"'),
  ('<p class="map-note">Ubicaciones aproximadas. · <a href="/escalon/" style="text-decoration:underline">¿Tienes propiedad en la Escalón? Mira los datos de la zona →</a></p>', '<p class="map-note">Approximate locations. · <a href="/escalon/" hreflang="es" style="text-decoration:underline">Own property in Colonia Escalón? See the area data (in Spanish) →</a></p>'),
  # resultados
- ('<div class="eyebrow">Resultados reales</div>', '<div class="eyebrow">Real results</div>'),
  ('Antes y después de hōm', 'Before and after hōm'),
  ('aria-label="Apartamento de 2 habitaciones en Vistas de Masferrer, San Salvador"', 'aria-label="2-bedroom apartment in Vistas de Masferrer, San Salvador"'),
  ('<h3>Apartamento 2 hab. · Masferrer 705</h3>', '<h3>2-bed apartment · Masferrer 705</h3>'),
@@ -125,10 +120,9 @@ PARES = [
  ('<b>Alejandro Acuña</b> · Propietario · Administración en Airbnb desde 2024', '<b>Alejandro Acuña</b> · Owner · Airbnb management since 2024'),
  # nosotros
  ('aria-label="Apartamento gestionado por hōm"', 'aria-label="Apartment managed by hōm"'),
- ('<div class="eyebrow">Sobre nosotros</div>', '<div class="eyebrow">About us</div>'),
  ('Somos anfitriones antes que administradores', 'We were hosts before we were managers'),
- ('Llevamos 4 años recibiendo huéspedes en El Salvador. Empezamos con nuestras propias propiedades, aprendimos qué hace que un huésped deje cinco estrellas y qué números hacen rentable una propiedad, y hoy aplicamos ese mismo estándar a cada propiedad que gestionamos.',
-  'We have been hosting guests in El Salvador for 4 years. We started with our own properties, learned what makes a guest leave five stars and which numbers make a property profitable, and today we apply that same standard to every property we manage.'),
+ ('Llevamos 5 años recibiendo huéspedes en El Salvador. Empezamos con nuestras propias propiedades, aprendimos qué hace que un huésped deje cinco estrellas y qué números hacen rentable una propiedad, y hoy aplicamos ese mismo estándar a cada propiedad que gestionamos.',
+  'We have been hosting guests in El Salvador for 5 years. We started with our own properties, learned what makes a guest leave five stars and which numbers make a property profitable, and today we apply that same standard to every property we manage.'),
  ('<span>años como anfitriones</span>', '<span>years as hosts</span>'),
  ('<span>huéspedes recibidos</span>', '<span>guests hosted</span>'),
  ('<span>en 479 reseñas</span>', '<span>across 479 reviews</span>'),
@@ -143,7 +137,6 @@ PARES = [
  ('>Ver nuestro perfil y reseñas en Airbnb →</a>', '>See our Airbnb profile and reviews →</a>'),
  ('Síguenos: <a', 'Follow us: <a'),
  # planes
- ('<div class="eyebrow">Planes</div>', '<div class="eyebrow">Plans</div>'),
  ('Solo ganamos si tú ganas', 'We only earn when you earn'),
  ('Cobramos un porcentaje de lo reservado. Sin cuota fija, sin permanencia.', 'We charge a percentage of bookings. No fixed fee, no lock-in.'),
  ('data-z="ciudad" type="button">Ciudad</button><button data-z="playa" type="button">Playa</button>', 'data-z="ciudad" type="button">City</button><button data-z="playa" type="button">Beach</button>'),
@@ -216,7 +209,6 @@ PARES = [
  ('placeholder="Estado de la propiedad, si está amueblada, si hoy se renta, etc."', 'placeholder="Condition, whether it is furnished, whether it is rented today, etc."'),
  ('>Enviar referido →</button>', '>Send referral →</button>'),
  # preguntas
- ('<div class="eyebrow">Preguntas frecuentes</div>', '<div class="eyebrow">FAQ</div>'),
  ('Lo que nos preguntan los propietarios', 'What owners ask us'),
  ('¿Qué tengo que hacer yo como propietario? <span>+</span></summary><p>Nada. Nosotros manejamos la gestión completa. Durante el mes pagamos los gastos del día a día de tu propiedad (insumos, reparaciones menores y lo que haga falta para operar). A fin de mes te enviamos el reporte con la conciliación de esos gastos y te hacemos un solo cobro. Ese es el único contacto que necesitas tener con nosotros.',
   'What do I have to do as an owner? <span>+</span></summary><p>Nothing. We handle the full management. During the month we pay your property’s day-to-day costs (supplies, minor repairs and whatever it takes to operate). At the end of the month we send you a report reconciling those costs and charge you once. That is the only contact you need to have with us.'),
@@ -233,7 +225,6 @@ PARES = [
  ('Análisis gratis y sin compromiso. Déjanos tus datos y te contactamos, o escríbenos directo.', 'Free, no-commitment analysis. Leave your details and we will contact you, or message us directly.'),
  ('<div class="or">¿Prefieres WhatsApp?</div>', '<div class="or">Prefer WhatsApp?</div>'),
  ('data-msg="Hola, quiero saber cuánto puede facturar mi propiedad.">Escribir por WhatsApp →</a>', 'data-msg="Hi, I would like to know how much my property can earn.">Message us on WhatsApp →</a>'),
- ('Aceptamos solo 3 propiedades nuevas al mes para cuidar la calidad.', 'We take on only 3 new properties a month to protect quality.'),
  ('data-form="Propietario interesado"', 'data-form="Interested owner (EN)"'),
  ('<label>Nombre<input name="Nombre"', '<label>Name<input name="Nombre"'),
  ('<label>Teléfono / WhatsApp<input name="Teléfono"', '<label>Phone / WhatsApp<input name="Teléfono"'),
@@ -245,6 +236,7 @@ PARES = [
  ('<span>Mensaje <small>(opcional)</small></span>', '<span>Message <small>(optional)</small></span>'),
  ('>Quiero mi análisis gratis →</button>', '>Get my free analysis →</button>'),
  # footer / flotante
+ ('<span class="tagline">Tu propiedad, nuestro compromiso.</span>', '<span class="tagline">Your property, our commitment.</span>'),
  ('data-msg="Hola, quiero información sobre la gestión de mi propiedad."', 'data-msg="Hi, I would like information about managing my property."'),
  ('<a class="wa" data-msg="Hola">WhatsApp</a>', '<a class="wa" data-msg="Hi">WhatsApp</a>'),
  # scripts

@@ -22,18 +22,18 @@ CSS = """
 .art img{width:100%;border-radius:12px;margin:10px 0 6px;display:block;aspect-ratio:3/2;object-fit:cover}
 .art figure{margin:0 0 22px}
 .art figcaption{font-size:.9rem;color:var(--muted)}
-.art .tip{background:#fff;border-left:4px solid var(--orange);padding:16px 20px;border-radius:0 12px 12px 0;margin:8px 0 22px}
+.art .tip{background:#fff;padding:18px 22px;border-radius:12px;margin:8px 0 22px}
 .art .stat{background:var(--ink);color:#fff;border-radius:14px;padding:24px 26px;margin:24px 0}
-.art .stat b{color:var(--orange);font-size:1.9rem;display:block;line-height:1.1;margin-bottom:6px}
+.art .stat b{font-family:var(--display);font-weight:600;color:var(--azul-claro);font-size:1.9rem;display:block;line-height:1.1;margin-bottom:6px}
 .check{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 28px;margin:40px 0}
 .check h2{margin-top:0}
 .check ul{list-style:none;margin:0}
 .check li{padding-left:30px;position:relative}
-.check li:before{content:"";position:absolute;left:0;top:.35em;width:16px;height:16px;border:2px solid var(--orange);border-radius:4px}
-.bcta{background:var(--orange);color:#fff;border-radius:14px;padding:30px;margin:44px 0 10px}
-.bcta h2{margin:0 0 10px;font-size:1.6rem;color:#fff}
+.check li:before{content:"";position:absolute;left:0;top:.35em;width:16px;height:16px;border:2px solid var(--azul);border-radius:4px}
+.bcta{background:var(--navy) url(/img/marca/patron-navy.jpg) center/1200px auto;color:var(--cream);border-radius:14px;padding:34px;margin:44px 0 10px}
+.bcta h2{margin:0 0 10px;font-size:1.8rem;color:var(--cream)}
 .bcta p{margin:0 0 18px}
-.bcta .btn{background:var(--ink);border-radius:10px}
+.bcta .btn{background:var(--orange)}
 .autor{display:flex;gap:18px;align-items:center;border-top:1px solid var(--line);padding-top:28px;margin-top:44px}
 .autor .av{flex:0 0 72px;width:72px;height:72px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px}
 .autor b{font-size:1.1rem}
@@ -195,7 +195,7 @@ def page(lang, up, title, desc, url, body, ld, alt_es, alt_en, og_img="https://h
 <title>{H.escape(title)}</title>
 <meta name="description" content="{H.escape(desc)}">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#181413">
+<meta name="theme-color" content="#011D32">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="es" href="https://homlatam.com{alt_es}">
 <link rel="alternate" hreflang="en" href="https://homlatam.com{alt_en}">
@@ -214,7 +214,7 @@ def page(lang, up, title, desc, url, body, ld, alt_es, alt_en, og_img="https://h
 </head><body>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4369760116620796&amp;ev=PageView&amp;noscript=1"></noscript>
 <nav>
-  <a href="{L['home']}"><img src="{up}img/logo-claro-sm.png" alt="hōm property management" width="140" height="38"></a>
+  <a href="{L['home']}"><img src="{up}img/marca/hom-logo-completo-crema.svg" alt="hōm property management" width="151" height="42"></a>
   <div class="links">{L['links']}</div>
   <div class="nav-r">{sw}{L['cta']}</div>
 </nav>
