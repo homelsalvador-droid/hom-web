@@ -14,8 +14,6 @@ También hay que cambiar:
 - La frase "Aceptamos solo 3 propiedades nuevas al mes" si no aplica.
 
 ## Versión en inglés
-`en/index.html` se genera desde `index.html`. Después de cambiar la página en español, corre:
+Desde la web 2026 (diciembre de 2026), `index.html` y `en/index.html` se editan a mano: si cambias un texto en español, cambia también su versión en inglés. Ambas usan los mismos `styles.css`, `app.js` y `page.js` de la raíz.
 
-    python3 tools/build_en.py
-
-Si cambiaste un texto, agrega su traducción en `tools/build_en.py` (lista `PARES`). El script avisa qué textos no encontró.
+Los scripts de `tools/` (build_en, build_escalon, build_blog) quedaron desactivados porque dependían del diseño anterior; `/blog/` y `/escalon/` conservan ese diseño hasta que se rehagan.

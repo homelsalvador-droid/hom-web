@@ -1,3 +1,4 @@
+import sys; sys.exit("Desactivado: desde la web 2026, index.html y en/index.html se editan a mano y ya no sirven de plantilla. Correr este script dañaría el sitio.")
 """Genera escalon/index.html reutilizando estilos, formulario y scripts de index.html."""
 import re, pathlib, json
 R = pathlib.Path(__file__).resolve().parent.parent
