@@ -45,9 +45,6 @@ mainjs = cut("<script>\n/* === EDITA AQUÍ", "/* animación: contadores")
 mainjs = mainjs.replace('document.getElementById("open-ref").addEventListener("click",()=>refDlg.showModal());\nrefDlg.addEventListener("click",e=>{if(e.target===refDlg)refDlg.close()});\n', "")
 mainjs = mainjs.replace('const refDlg=document.getElementById("ref-dialog"),', 'const refDlg={open:false},')
 mainjs += 'document.getElementById("yr").textContent=new Date().getFullYear();\n</script>'
-mapjs = cut("function initMap(){", "</script>").replace('"vendor/leaflet/leaflet.js"', '"../vendor/leaflet/leaflet.js"')
-mapjs = re.sub(r'\s*// Etiquetas por zona\n.*?\n', "\n", mapjs)
-mapjs = mapjs.replace(".setView([SITIOS[i][2],SITIOS[i][3]],15)", ".setView([SITIOS[i][2],SITIOS[i][3]],16)")
 gtag = cut('<script async src="https://www.googletagmanager.com', '<script type="application/ld+json">')
 
 URL = "https://homlatam.com/escalon/"
@@ -79,7 +76,7 @@ html = f"""<!doctype html>
 <link rel="icon" href="../img/favicon.png">
 {gtag}<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 {style}
-<link rel="stylesheet" href="../vendor/leaflet/leaflet.css" media="print" onload="this.media='all'"></head><body>
+</head><body>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4369760116620796&amp;ev=PageView&amp;noscript=1"></noscript>
 
 <nav>
@@ -135,21 +132,6 @@ html = f"""<!doctype html>
   {cases}
 </section>
 
-<section style="padding-top:0" id="mapa">
-  <div class="head">
-    <h2>Ya tenemos equipo en tu edificio o a pocas cuadras<span class="dot">.</span></h2>
-  </div>
-  <div class="map-wrap">
-    <div id="map" role="img" aria-label="Mapa de edificios gestionados por hōm en la Colonia Escalón"></div>
-    <ul class="map-list">
-      <li data-i="0"><b>Vistas de Masferrer</b><span>Colonia Escalón</span></li>
-      <li data-i="1"><b>Panorama Tower</b><span>Colonia Escalón</span></li>
-      <li data-i="2"><b>Condominio 105</b><span>Colonia Escalón</span></li>
-    </ul>
-  </div>
-  <p class="map-note">Ubicaciones aproximadas.</p>
-</section>
-
 {okdlg}
 
 {faq}
@@ -160,14 +142,6 @@ html = f"""<!doctype html>
 <a class="wa-float wa" data-msg="Hola, tengo una propiedad en la Escalón y quiero información."><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2s.2-1.1.1-1.2z"/></svg>WhatsApp</a>
 
 {mainjs}
-
-<script>
-const SITIOS=[
-  ["Vistas de Masferrer","Colonia Escalón",13.7128,-89.2445],
-  ["Panorama Tower","Colonia Escalón",13.7062,-89.2398],
-  ["Condominio 105","Colonia Escalón",13.7018,-89.2472]
-];
-{mapjs}</script>
 </body></html>
 """
 (R/"escalon"/"index.html").write_text(html, encoding="utf-8")

@@ -100,7 +100,7 @@ section{padding:128px 96px}
 .ba .after b{color:var(--cream)}
 .quote{margin-top:20px;font-size:15px;line-height:1.5;color:#233847;font-style:italic}
 /* plans */
-.toggle{display:inline-flex;border:1.5px solid var(--ink);margin-bottom:44px;border-radius:999px;overflow:hidden;padding:3px}
+.toggle{display:inline-flex;gap:4px;border:1px solid var(--ink);margin-bottom:44px;border-radius:999px;padding:4px;background:#fff}
 .plans{display:grid;grid-template-columns:1fr 1.12fr 1fr;align-items:stretch;gap:0}
 .plan{border:1px solid var(--line);background:#fff;padding:44px 38px;display:flex;flex-direction:column;border-radius:10px}
 .plan.basic{opacity:.92}
@@ -166,7 +166,8 @@ a{color:inherit;text-decoration:none}
 a.btn{cursor:pointer}
 .btn:hover{filter:brightness(1.08)}
 button.btn{border:0;font-family:inherit;cursor:pointer}
-.toggle button{padding:12px 26px;font-size:15px;font-weight:700;background:transparent;border:0;font-family:inherit;cursor:pointer;color:var(--ink)}
+.toggle button{padding:11px 28px;font-size:16px;font-weight:700;background:transparent;border:0;border-radius:999px;font-family:inherit;cursor:pointer;color:var(--ink);transition:background .2s,color .2s}
+.toggle button:not(.on):hover{background:var(--cream-2)}
 .toggle button.on{background:var(--ink);color:var(--cream)}
 details.q{display:block}
 details.q summary{display:flex;justify-content:space-between;cursor:pointer;list-style:none}
@@ -242,20 +243,6 @@ details.q p{font-weight:400;font-size:17px;line-height:1.55;color:var(--muted);m
 a.ab{text-decoration:underline;text-underline-offset:3px;color:inherit}
 .ab-btn{margin-top:36px;background:transparent;border:1px solid var(--navy);color:var(--navy)}
 .ab-btn:hover{background:var(--navy);color:var(--cream);filter:none}
-.map-wrap{display:grid;grid-template-columns:1.6fr 1fr;border:1px solid var(--line);background:#fff;border-radius:10px;overflow:hidden}
-#map{height:480px;z-index:1}
-.map-list{list-style:none;border-left:1px solid var(--line)}
-.map-list li{padding:18px 24px;border-bottom:1px solid var(--line);cursor:pointer;display:flex;flex-direction:column;gap:4px}
-.map-list li:hover,.map-list li.on{background:var(--cream-2)}
-.map-list li b{font-family:var(--display);font-weight:600;font-size:18px}
-.map-list li b:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--orange);margin-right:10px}
-.map-list li span{font-size:14px;color:var(--muted);padding-left:20px}
-.map-note{font-size:13px;color:var(--muted);margin-top:10px}
-.hpin{background:var(--orange);width:18px;height:18px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.3)}
-.zlabel span{display:inline-block;transform:translate(-50%,-48px);background:var(--ink);color:var(--cream);font-weight:700;font-size:13px;padding:6px 10px;border-radius:20px;white-space:nowrap}
-.leaflet-popup-content{font-family:var(--text)}
-#map{filter:saturate(.9)}
-@media (max-width:760px){.map-wrap{grid-template-columns:1fr}#map{height:340px}.map-list{border-left:0;border-top:1px solid var(--line)}}
 .r2r{background:var(--cream-2)}
 .r2r-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
 .r2r h2{font-size:44px;line-height:1.06;margin:14px 0 22px}
@@ -436,7 +423,7 @@ dialog.okpop[open]{animation:okin .45s cubic-bezier(.2,.9,.3,1.2)}
 @media (max-width:1100px){.mk{grid-template-columns:1fr;gap:48px}}
 @media (max-width:760px){.mk{gap:36px;margin-bottom:72px}.mk h2{font-size:34px}.mk-revs{grid-template-columns:1fr}.mk-in{padding:26px 22px 30px}.mk-rank{flex-wrap:wrap;row-gap:6px}.mk-rank b{font-size:64px}.mk-row .h{font-size:22px}}
 </style>
-<link rel="stylesheet" href="vendor/leaflet/leaflet.css" media="print" onload="this.media='all'"></head><body>
+</head><body>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4369760116620796&amp;ev=PageView&amp;noscript=1"></noscript>
 
 <nav>
@@ -527,26 +514,6 @@ dialog.okpop[open]{animation:okin .45s cubic-bezier(.2,.9,.3,1.2)}
     <button class="cbtn next" type="button" aria-label="Foto siguiente">›</button>
     <div class="cdots"></div>
   </div>
-</section>
-
-<section style="padding-top:0" id="mapa">
-  <div class="head">
-    <h2>Ya operamos en los mejores edificios de San Salvador y la costa<span class="dot">.</span></h2>
-    <p>Si tu propiedad está en uno de estos edificios o cerca, ya tenemos equipo en la zona.</p>
-  </div>
-  <div class="map-wrap">
-    <div id="map" role="img" aria-label="Mapa de propiedades gestionadas por hōm"></div>
-    <ul class="map-list">
-      <li data-i="0"><b>Vistas de Masferrer</b><span>Colonia Escalón</span></li>
-      <li data-i="1"><b>Panorama Tower</b><span>Colonia Escalón</span></li>
-      <li data-i="2"><b>Condominio 105</b><span>Colonia Escalón</span></li>
-      <li data-i="3"><b>Lomas 500</b><span>Lomas de San Francisco</span></li>
-      <li data-i="4"><b>Avitat Joy</b><span>Antiguo Cuscatlán</span></li>
-      <li data-i="6"><b>Art Haus</b><span>San Benito</span></li>
-      <li data-i="5"><b>Las Veraneras</b><span>Acajutla, Sonsonate</span></li>
-    </ul>
-  </div>
-  <p class="map-note">Ubicaciones aproximadas. · <a href="/escalon/" style="text-decoration:underline">¿Tienes propiedad en la Escalón? Mira los datos de la zona →</a></p>
 </section>
 
 <section class="cases" id="resultados">
@@ -877,34 +844,5 @@ document.getElementById("yr").textContent=new Date().getFullYear();
 </script>
 
 <script>
-// Ubicaciones aproximadas (lat, lng). Ajusta si hace falta.
-const SITIOS=[
-  ["Vistas de Masferrer","Colonia Escalón",13.7128,-89.2445],
-  ["Panorama Tower","Colonia Escalón",13.7062,-89.2398],
-  ["Condominio 105","Colonia Escalón",13.7018,-89.2472],
-  ["Lomas 500","Lomas de San Francisco",13.6872,-89.2560],
-  ["Avitat Joy","Antiguo Cuscatlán",13.6765,-89.2478],
-  ["Las Veraneras","Acajutla, Sonsonate",13.5300,-89.8030],
-  ["Art Haus","San Benito",13.6985,-89.2395]
-];
-function initMap(){try{
-  const map=L.map("map",{scrollWheelZoom:false});
-  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,attribution:"Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap"}).addTo(map);
-  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",{maxZoom:16}).addTo(map);
-  const icon=L.divIcon({className:"",html:'<div class="hpin"></div>',iconSize:[16,16],iconAnchor:[8,8]});
-  const marks=SITIOS.map(([n,z,la,ln])=>L.marker([la,ln],{icon,title:n,alt:n}).addTo(map).bindPopup("<b>"+n+"</b><br>"+z));
-  // Etiquetas por zona
-  [["San Salvador",13.6990,-89.2440],["Acajutla",13.5300,-89.8030]].forEach(([t,la,ln])=>L.marker([la,ln],{interactive:false,keyboard:false,icon:L.divIcon({className:"zlabel",html:"<span>"+t+"</span>",iconSize:null})}).addTo(map));
-  map.fitBounds(L.latLngBounds(SITIOS.map(x=>[x[2],x[3]])),{padding:[40,40]});
-  document.querySelectorAll(".map-list li").forEach(li=>li.addEventListener("click",()=>{
-    const i=+li.dataset.i;document.querySelectorAll(".map-list li").forEach(x=>x.classList.toggle("on",x===li));
-    map.setView([SITIOS[i][2],SITIOS[i][3]],15);marks[i].openPopup();
-  }));
-}catch(e){document.getElementById("map").style.display="none";}}
-/* El mapa se carga solo cuando el visitante se acerca a esa sección (página más rápida) */
-(()=>{const el=document.getElementById("map");let done=false;
-const load=()=>{if(done)return;done=true;const sc=document.createElement("script");sc.src="vendor/leaflet/leaflet.js";sc.onload=initMap;document.body.appendChild(sc)};
-if(!("IntersectionObserver" in window))return load();
-const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();load()}},{rootMargin:"600px"});io.observe(el);})();
 </script>
 </body></html>
