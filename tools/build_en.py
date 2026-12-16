@@ -48,7 +48,6 @@ PARES = [
  ('>Nuestro perfil en Airbnb</a>', '>Our Airbnb profile</a>'),
  ('aria-label="Sala con vista al volcán de San Salvador"', 'aria-label="Living room with a view of the San Salvador volcano"'),
  ('<span>calificación promedio</span>', '<span>average rating</span>'),
- ('<span>reseñas de huéspedes</span>', '<span>guest reviews</span>'),
  ('reseñas verificadas en Airbnb · ', 'verified Airbnb reviews · '),
  ('>ver perfil →</a>', '>see profile →</a>'),
  ('lo que factura el promedio de San Salvador', 'what the average San Salvador listing earns'),
