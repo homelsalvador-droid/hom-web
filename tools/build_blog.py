@@ -30,8 +30,8 @@ CSS = """
 .check ul{list-style:none;margin:0}
 .check li{padding-left:30px;position:relative}
 .check li:before{content:"";position:absolute;left:0;top:.35em;width:16px;height:16px;border:2px solid var(--azul);border-radius:4px}
-.bcta{background:var(--navy) url(/img/marca/patron-navy.jpg) center/1200px auto;color:var(--cream);border-radius:14px;padding:34px;margin:44px 0 10px}
-.bcta h2{margin:0 0 10px;font-size:1.8rem;color:var(--cream)}
+.bcta{background:var(--bruma);color:var(--navy);border-radius:14px;padding:34px;margin:44px 0 10px}
+.bcta h2{margin:0 0 10px;font-size:1.8rem;color:var(--navy)}
 .bcta p{margin:0 0 18px}
 .bcta .btn{background:var(--orange)}
 .autor{display:flex;gap:18px;align-items:center;border-top:1px solid var(--line);padding-top:28px;margin-top:44px}
