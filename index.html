@@ -100,7 +100,7 @@ section{padding:128px 96px}
 .ba .after b{color:var(--cream)}
 .quote{margin-top:20px;font-size:15px;line-height:1.5;color:#233847;font-style:italic}
 /* plans */
-.toggle{display:inline-flex;border:1.5px solid var(--ink);margin-bottom:44px;border-radius:999px;overflow:hidden;padding:3px}
+.toggle{display:inline-flex;gap:4px;border:1px solid var(--ink);margin-bottom:44px;border-radius:999px;padding:4px;background:#fff}
 .plans{display:grid;grid-template-columns:1fr 1.12fr 1fr;align-items:stretch;gap:0}
 .plan{border:1px solid var(--line);background:#fff;padding:44px 38px;display:flex;flex-direction:column;border-radius:10px}
 .plan.basic{opacity:.92}
@@ -166,7 +166,8 @@ a{color:inherit;text-decoration:none}
 a.btn{cursor:pointer}
 .btn:hover{filter:brightness(1.08)}
 button.btn{border:0;font-family:inherit;cursor:pointer}
-.toggle button{padding:12px 26px;font-size:15px;font-weight:700;background:transparent;border:0;font-family:inherit;cursor:pointer;color:var(--ink)}
+.toggle button{padding:11px 28px;font-size:16px;font-weight:700;background:transparent;border:0;border-radius:999px;font-family:inherit;cursor:pointer;color:var(--ink);transition:background .2s,color .2s}
+.toggle button:not(.on):hover{background:var(--cream-2)}
 .toggle button.on{background:var(--ink);color:var(--cream)}
 details.q{display:block}
 details.q summary{display:flex;justify-content:space-between;cursor:pointer;list-style:none}
