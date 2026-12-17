@@ -474,15 +474,15 @@ dialog.okpop[open]{animation:okin .45s cubic-bezier(.2,.9,.3,1.2)}
 /* ===== artículo: rentabilidad (resaltados acordados) ===== */
 .art strong{font-weight:700}
 /* 1 · respuesta corta */
-.corta{background:#fff;border-radius:14px;padding:28px 30px 26px;margin:4px 0 26px;border-top:4px solid var(--orange)}
-.corta p{font-size:1.2rem;line-height:1.55;margin:0}
-.corta p+p{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:1.1rem;color:#233847}
-.corta .dura{font-family:var(--display);font-weight:600;color:var(--ink)}
-.corta b{font-family:var(--display);font-weight:600;font-size:1.3em;color:var(--ink);font-variant-numeric:tabular-nums}
+.corta{background:#fff;border-left:4px solid var(--orange);border-radius:0 14px 14px 0;padding:28px 32px 28px 30px;margin:4px 0 26px}
+.corta p{margin:0}
+.corta .si{font-size:1.1rem;line-height:1.65;font-weight:400;color:var(--ink)}
+.corta .dato{margin-top:12px;font-size:1.1rem;line-height:1.65;color:#233847}
+.corta .dato b{font-weight:400;color:inherit}
 /* 2 · tabla por zona */
 .tzona{margin:10px 0 26px;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
 .tzona table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-.tzona th,.tzona td{padding:13px 18px;text-align:right;border-bottom:1px solid var(--line);font-size:1rem}
+.tzona th,.tzona td{padding:13px 18px;text-align:center;border-bottom:1px solid var(--line);font-size:1rem}
 .tzona th:first-child,.tzona td:first-child{text-align:left}
 .tzona thead th{background:var(--ink);color:var(--cream);font-family:var(--display);font-weight:600;font-size:.95rem;letter-spacing:.02em;border-bottom:0}
 .tzona tbody th{font-weight:400}
@@ -494,25 +494,43 @@ dialog.okpop[open]{animation:okin .45s cubic-bezier(.2,.9,.3,1.2)}
 /* 3 · caso Masferrer 705 */
 .caso{background:var(--ink);color:var(--cream);border-radius:14px;overflow:hidden;margin:18px 0 26px}
 .caso img{width:100%;height:auto;aspect-ratio:16/8;display:block;object-fit:cover;object-position:center 60%;border-radius:0;margin:0}
-.caso .in{padding:26px 30px 24px}
-.caso .nom{font-family:var(--display);font-weight:600;font-size:1.35rem;line-height:1.2}
-.caso .sub{font-size:.95rem;color:var(--azul-claro);margin-top:4px}
-.caso table{width:100%;border-collapse:collapse;margin-top:18px;font-variant-numeric:tabular-nums}
+.caso .in{padding:28px 30px}
+.caso .nom{font-family:var(--display);font-weight:600;font-size:1.3rem;line-height:1.25}
+.caso .sub,.caso thead th,.caso .nota{font-family:var(--text);font-size:.95rem;font-weight:400;font-style:normal;letter-spacing:0;text-transform:none;color:var(--azul-claro)}
+.caso .sub{margin-top:2px}
+.caso table{width:100%;border-collapse:collapse;margin-top:22px;font-variant-numeric:tabular-nums;table-layout:fixed}
 .caso th,.caso td{padding:14px 0;text-align:right;border-bottom:1px solid var(--rule-d);vertical-align:baseline}
-.caso th:first-child{text-align:left}
-.caso thead th{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--azul-claro);font-weight:700;padding-top:0}
-.caso tbody th{font-weight:400;font-size:1rem;opacity:.85}
-.caso td{font-family:var(--display);font-weight:600;font-size:1.25rem;color:var(--azul-claro);padding-left:12px}
-.caso td.hom{font-size:2.1rem;color:var(--cream);line-height:1}
+.caso th:first-child{text-align:left;width:34%}
+.caso thead th{padding-top:0;padding-bottom:10px}
+.caso tbody th{font-family:var(--text);font-weight:400;font-size:.95rem;color:var(--cream)}
+.caso td{font-family:var(--display);font-weight:600;font-size:1.3rem;line-height:1.25;color:var(--azul-claro)}
+.caso td.hom{color:var(--cream)}
 .caso tbody tr:last-child>*{border-bottom:0}
-.caso .nota{margin:14px 0 0;font-size:.92rem;font-style:italic;color:var(--azul-claro)}
+.caso .nota{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--rule-d)}
 /* 4 · cita */
-.cita{margin:26px 0 24px;padding:4px 0 4px 26px;border-left:4px solid var(--orange)}
+.cita{position:relative;margin:30px 0 28px;padding:8px 0 8px 64px}
+.cita::before{position:absolute;font-family:var(--display);font-weight:600;font-size:4.5rem;line-height:1;color:var(--orange)}
+.cita::before{content:"\201C";left:8px;top:6px}
+.cita blockquote p::after{content:"\201D";font-family:var(--display);font-weight:600;font-size:2.4em;line-height:0;vertical-align:-.38em;margin-left:6px;color:var(--orange)}
 .cita p{font-family:var(--display);font-weight:500;font-size:1.6rem;line-height:1.3;letter-spacing:-.01em;margin:0}
 .cita em{font-weight:600;color:var(--ink)}
 .cita figcaption{margin-top:10px;font-size:.95rem;color:var(--muted)}
+/* notas de fuente */
+.art sup.ref{font-size:.65em;line-height:0;margin-left:1px}
+.art sup.ref a{color:var(--azul-texto);font-weight:700;padding:0 2px}
+.fuentes-box{margin-top:36px;padding-top:16px;border-top:1px solid var(--line)}
+.art .fuentes-t{margin:0 0 6px;font-size:.88rem;font-weight:700;color:var(--muted)}
+.fuentes{margin:0 0 0 18px!important;font-size:.88rem;line-height:1.55;color:var(--muted)}
+.fuentes li{margin:0 0 6px}
+.fuentes a{color:var(--azul-texto)}
 /* preguntas */
-.art h3{font-family:var(--display);font-weight:600;font-size:1.2rem;line-height:1.3;margin:22px 0 6px}
+.faqs{margin:8px 0 10px}
+.faqs a{text-decoration:underline}
+.faqs details.q{padding:0;font-size:1rem;font-weight:400}
+.faqs details.q summary{align-items:center;gap:16px;padding:18px 0;font-family:var(--display);font-weight:600;font-size:1.15rem;line-height:1.3}
+.faqs details.q summary span{flex:none;font-size:1.5rem;font-weight:400;line-height:1;transition:transform .2s}
+.faqs details.q p{margin:0 0 18px;font-size:1.05rem;line-height:1.65;color:#233847}
+.faqs details.q summary:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
 /* 5 · llamado a la acción con formulario */
 .bcta{padding:34px 34px 30px}
 .art .bcta h2{font-family:var(--display);font-weight:600;margin-top:0}
@@ -522,7 +540,7 @@ dialog.okpop[open]{animation:okin .45s cubic-bezier(.2,.9,.3,1.2)}
 .bcta .frm .full{grid-column:1/-1}
 .bcta .frm .btn{grid-column:1/-1;border:0;cursor:pointer;font-family:inherit}
 .hp{position:absolute;left:-9999px}
-@media(max-width:640px){.corta{padding:22px 20px}.corta p{font-size:1.1rem}.tzona th,.tzona td{padding:11px 10px;font-size:.92rem}.tzona td{font-size:.98rem}.caso .in{padding:22px 20px}.caso td.hom{font-size:1.6rem}.caso td{font-size:1.05rem}.cita p{font-size:1.3rem}.cita{padding-left:18px}.caso thead th{letter-spacing:.04em;font-size:.7rem}.bcta{padding:24px 20px}.bcta .frm{grid-template-columns:1fr}}
+@media(max-width:640px){.corta{padding:22px 20px}.corta .si,.corta .dato{font-size:1.05rem}.tzona th,.tzona td{padding:11px 10px;font-size:.92rem}.tzona td{font-size:.98rem}.caso .in{padding:22px 20px}.caso td{font-size:1.15rem}.caso th:first-child{width:30%}.cita p{font-size:1.3rem}.cita{padding:6px 0 6px 44px}.cita::before{font-size:3.4rem;left:0;top:4px}.caso .sub,.caso thead th,.caso .nota,.caso tbody th{font-size:.88rem}.bcta{padding:24px 20px}.bcta .frm{grid-template-columns:1fr}}
 </style>
 </head><body>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4369760116620796&amp;ev=PageView&amp;noscript=1"></noscript>
@@ -539,12 +557,12 @@ dialog.okpop[open]{animation:okin .45s cubic-bezier(.2,.9,.3,1.2)}
   <article class="art">
 <h2>¿Es rentable un Airbnb en El Salvador? La respuesta corta</h2>
 <div class="corta">
-<p>Sí, pero depende de varios factores: la zona, la temporada, cómo lo amuebles y la operación. <span class="dura">Si alguien te dice que sí en todos los casos, o te está mintiendo o no sabe de lo que habla.</span></p>
-<p>En Escalón Media, un apartamento de 2 habitaciones factura en promedio <b>$16,288 al año, con 65 % de ocupación</b> (AirDNA, últimos 12 meses a noviembre de 2026). Los mejores de esa misma zona llegan a <b>$26,000 o $29,000</b>. Esa diferencia, con la misma ubicación y el mismo tamaño, es lo que más me interesa que entiendas.</p>
+<p class="si">Sí, pero depende de varios factores: la zona, la temporada, cómo lo amuebles y la operación. Si alguien te dice que sí en todos los casos, o te está mintiendo o no sabe de lo que habla.</p>
+<p class="dato">En Escalón Media, un apartamento de 2 habitaciones factura en promedio <b>$16,288 al año, con 65 % de ocupación</b><sup class="ref"><a href="#fuente-1" id="ref-1-a" aria-label="Fuente 1">1</a></sup>. Los mejores de esa misma zona llegan a <b>$26,000 o $29,000</b>. Esa diferencia, con la misma ubicación y el mismo tamaño, es lo que más me interesa que entiendas.</p>
 </div>
 
 <h2>Cuánto gana un Airbnb en San Salvador, por zona</h2>
-<p>Ingreso anual promedio por zona y número de habitaciones:</p>
+<p>Ingreso anual promedio por zona y número de habitaciones<sup class="ref"><a href="#fuente-1" id="ref-1-b" aria-label="Fuente 1">1</a></sup>:</p>
 <figure class="tzona">
 <table>
 <thead><tr><th scope="col">Zona</th><th scope="col">1 hab.</th><th scope="col">2 hab.</th><th scope="col">3 hab.</th></tr></thead>
@@ -557,7 +575,6 @@ dialog.okpop[open]{animation:okin .45s cubic-bezier(.2,.9,.3,1.2)}
 <tr><th scope="row">San Benito</th><td>$11K</td><td>$13K</td><td>$16K</td></tr>
 </tbody>
 </table>
-<figcaption>Fuente: AirDNA, Departamento de San Salvador, últimos 12 meses a noviembre de 2026. La ocupación va de 50 % a 68 %.</figcaption>
 </figure>
 <p>En 1 habitación, la zona pesa mucho: Zona Rosa genera más del doble que Escalón Media. En 2 habitaciones, casi todas las zonas están entre $13,000 y $17,000, así que ahí la diferencia la hace cómo operes el apartamento. Si te interesa Escalón, aquí tienes <a href="/escalon/"><u>más datos de la zona</u></a>.</p>
 
@@ -576,7 +593,7 @@ dialog.okpop[open]{animation:okin .45s cubic-bezier(.2,.9,.3,1.2)}
 <div class="nom">Masferrer 705 · Nest by hōm</div>
 <div class="sub">2 habitaciones · Masferrer Norte, San Salvador</div>
 <table>
-<thead><tr><th scope="col">2024</th><th scope="col">Masferrer 705</th><th scope="col">Promedio 2 hab. Masferrer Norte</th></tr></thead>
+<thead><tr><th scope="col">2024</th><th scope="col">Masferrer 705</th><th scope="col">Promedio de la zona</th></tr></thead>
 <tbody>
 <tr><th scope="row">Ingreso del año</th><td class="hom">$34,140</td><td>$16,459</td></tr>
 <tr><th scope="row">Ocupación</th><td class="hom">90 %</td><td>70 %</td></tr>
@@ -585,7 +602,7 @@ dialog.okpop[open]{animation:okin .45s cubic-bezier(.2,.9,.3,1.2)}
 <p class="nota">Resultado de una propiedad; no garantiza ingresos futuros.</p>
 </div>
 </figure>
-<p>En 2024 generó $34,140 con 90 % de ocupación, el doble que el promedio de su zona (AirDNA; ingreso antes de la comisión de Airbnb, según mis registros). Hoy AirDNA lo ubica #2 de 112 anuncios en Masferrer Norte.</p>
+<p>En 2024 generó $34,140 con 90 % de ocupación, el doble que el promedio de su zona<sup class="ref"><a href="#fuente-2" id="ref-2-a" aria-label="Fuente 2">2</a></sup>. Hoy AirDNA lo ubica #2 de 112 anuncios en Masferrer Norte.</p>
 <p>La operación es importante, claro. Pero lo crucial es lo que siente el huésped al quedarse. Este apartamento lo decoré y lo amueblé con mucha dedicación.</p>
 <figure class="cita">
 <blockquote><p>No compré lo más caro, pero sí elegí un estilo definido y muebles de buena calidad: <em>buy nice, not thrice</em>, compra bien una vez para no comprar tres veces.</p></blockquote>
@@ -603,14 +620,21 @@ dialog.okpop[open]{animation:okin .45s cubic-bezier(.2,.9,.3,1.2)}
 <p>Con el promedio de AirDNA para un 2 habitaciones en Escalón Media ($16,288), después de Airbnb quedan unos $13,760 antes de gastos. Ese promedio incluye anuncios operados sin dedicación; en hōm trabajamos para estar por encima, como Masferrer 705, que lo duplicó.</p>
 
 <h2>Preguntas frecuentes</h2>
-<h3>¿Qué tan rentable es alquilar por Airbnb?</h3>
-<p>Un 2 habitaciones bien ubicado en San Salvador genera en promedio entre $13,000 y $17,000 al año, y los mejores pasan de $26,000. La diferencia está en la decoración y los muebles, el precio, las reseñas y la operación.</p>
-<h3>¿Cuánto tiene que generar un Airbnb para ser una buena inversión?</h3>
-<p>Depende de tu préstamo hipotecario, el apartamento y la zona. Lo que queda después de Airbnb, gastos y administración tiene que cubrir tu cuota. Si la cubre justo, es aceptable; si deja margen aun en meses bajos, es buena. <a class="wa" data-msg="Hola, quiero un análisis gratis de mi propiedad.">Escríbenos por WhatsApp</a> y te hacemos un análisis gratis.</p>
-<h3>¿Cuánto cobra Airbnb al dueño?</h3>
-<p>Actualmente, 15.5 % de cada reserva. Si trabajas con un administrador, su comisión va aparte.</p>
-<h3>¿Qué es mejor, rentar o Airbnb?</h3>
-<p>Depende. En números, con Airbnb puedes rentabilizar más. Pero con la renta tradicional, si el inquilino deja de pagar y no se va, sacarlo es un problema legal. Y los acabados se arruinan más cuando nadie revisa: no es lo mismo ver tu propiedad cada 4 días que una vez cada dos años. Airbnb sí exige más operación; si vives fuera, eso lo resuelve un equipo que lo opere por ti.</p>
+<div class="faqs"><details class="q"><summary>¿Qué tan rentable es alquilar por Airbnb?<span aria-hidden="true">+</span></summary><p>Un 2 habitaciones bien ubicado en San Salvador genera en promedio entre $13,000 y $17,000 al año, y los mejores pasan de $26,000. La diferencia está en la decoración y los muebles, el precio, las reseñas y la operación.</p></details>
+<details class="q"><summary>¿Cuánto tiene que generar un Airbnb para ser una buena inversión?<span aria-hidden="true">+</span></summary><p>Depende de tu préstamo hipotecario, el apartamento y la zona. Lo que queda después de Airbnb, gastos y administración tiene que cubrir tu cuota. Si la cubre justo, es aceptable; si deja margen aun en meses bajos, es buena. <a class="wa" data-msg="Hola, quiero un análisis gratis de mi propiedad.">Escríbenos por WhatsApp</a> y te hacemos un análisis gratis.</p></details>
+<details class="q"><summary>¿Cuánto cobra Airbnb al dueño?<span aria-hidden="true">+</span></summary><p>Actualmente, 15.5 % de cada reserva. Si trabajas con un administrador, su comisión va aparte.</p></details>
+<details class="q"><summary>¿Qué es mejor, rentar o Airbnb?<span aria-hidden="true">+</span></summary><p>Depende. En números, con Airbnb puedes rentabilizar más. Pero con la renta tradicional, si el inquilino deja de pagar y no se va, sacarlo es un problema legal. Y los acabados se arruinan más cuando nadie revisa: no es lo mismo ver tu propiedad cada 4 días que una vez cada dos años. Airbnb sí exige más operación; si vives fuera, eso lo resuelve un equipo que lo opere por ti.</p></details></div>
+
+<h2>En conclusión</h2>
+<p>Airbnb es una gran opción para rentabilizar tu inmueble. Te lo digo yo, que estoy en esto desde 2022 y sigo comprando inmuebles, porque me encanta preparar un espacio desde cero y ver cómo los huéspedes disfrutan la comodidad y el estilo que le di.</p>
+<p>Aun así, ten claro que esto lleva trabajo. Como en cualquier negocio, hay meses malos y meses muy buenos, igual que en una tienda.</p>
+<p>Si te interesa una asesoría personalizada, que operemos tu Airbnb o simplemente platicar de inversiones en bienes raíces, que es algo que me apasiona, <a class="wa" data-msg="Hola Christian, leí tu artículo sobre la rentabilidad de Airbnb en El Salvador."><u>escríbeme por WhatsApp</u></a>. Menciona que leíste este artículo y te contesto personalmente.</p>
+
+<div class="fuentes-box"><p class="fuentes-t">Fuentes</p>
+<ol class="fuentes">
+<li id="fuente-1">AirDNA, Departamento de San Salvador, últimos 12 meses a noviembre de 2026. En la tabla por zona, la ocupación va de 50 % a 68 %. <a href="#ref-1-a" aria-label="Volver al texto">↩</a></li>
+<li id="fuente-2">Ingreso de Masferrer 705 en 2024 antes de la comisión de Airbnb, según mis registros. Promedio de Masferrer Norte: AirDNA. <a href="#ref-2-a" aria-label="Volver al texto">↩</a></li>
+</ol></div>
 
 <div class="bcta" id="analisis">
 <h2>¿Tienes una propiedad en El Salvador?</h2>
@@ -619,8 +643,8 @@ dialog.okpop[open]{animation:okin .45s cubic-bezier(.2,.9,.3,1.2)}
   <label>Nombre<input name="Nombre" required autocomplete="name"></label>
   <label>Teléfono / WhatsApp<input name="Teléfono" type="tel" required autocomplete="tel" placeholder="+503 ..."></label>
   <label class="full">Correo<input name="Correo" type="email" required autocomplete="email"></label>
-  <label class="full">Ubicación de la propiedad<input name="Ubicación de la propiedad" required placeholder="Colonia y ciudad"></label>
-  <fieldset class="chips full"><legend>Cantidad de cuartos</legend><label><input type="radio" name="Cuartos" value="Estudio" required><span>Estudio</span></label><label><input type="radio" name="Cuartos" value="1"><span>1</span></label><label><input type="radio" name="Cuartos" value="2"><span>2</span></label><label><input type="radio" name="Cuartos" value="3"><span>3</span></label><label><input type="radio" name="Cuartos" value="4 o más"><span>4 o más</span></label></fieldset>
+  <label class="full"><span>Ubicación de la propiedad <small>(opcional)</small></span><input name="Ubicación de la propiedad" placeholder="Colonia y ciudad"></label>
+  <fieldset class="chips full"><legend>Cantidad de cuartos <small>(opcional)</small></legend><label><input type="radio" name="Cuartos" value="Estudio"><span>Estudio</span></label><label><input type="radio" name="Cuartos" value="1"><span>1</span></label><label><input type="radio" name="Cuartos" value="2"><span>2</span></label><label><input type="radio" name="Cuartos" value="3"><span>3</span></label><label><input type="radio" name="Cuartos" value="4 o más"><span>4 o más</span></label></fieldset>
   <label class="full">Hoy la propiedad está<select name="Situación actual"><option>Vacía</option><option>En renta tradicional</option><option>Ya en Airbnb</option><option>En construcción / por entregar</option></select></label>
   <input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
   <button class="btn" type="submit">Quiero mi análisis gratis</button>

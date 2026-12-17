@@ -101,6 +101,14 @@
         var n = val(form, 'nombre');
         ok = setError(form, 'nombre', n ? '' : (EN ? 'Tell us your name.' : 'Escribe tu nombre.')) && ok;
       }
+      if (form.elements.telefono) {
+        var t = val(form, 'telefono');
+        ok = setError(form, 'telefono', t.replace(/\D/g, '').length >= 8 ? '' : (EN ? 'Enter your phone or WhatsApp number.' : 'Escribe tu teléfono o WhatsApp.')) && ok;
+      }
+      if (form.elements.correo) {
+        var c = val(form, 'correo');
+        ok = setError(form, 'correo', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c) ? '' : (EN ? 'Enter a valid email.' : 'Escribe un correo válido.')) && ok;
+      }
       if (!ok) { var bad = form.querySelector('[aria-invalid="true"]'); if (bad) bad.focus(); return; }
 
       var parts = [];
@@ -112,6 +120,7 @@
         if (val(form, 'cuartos')) parts.push('Bedrooms: ' + val(form, 'cuartos'));
         if (val(form, 'estado')) parts.push('Today it is: ' + val(form, 'estado'));
         if (val(form, 'interes')) parts.push('Interested in: ' + val(form, 'interes'));
+        if (val(form, 'telefono')) parts.push('Phone: ' + val(form, 'telefono'));
         if (val(form, 'correo')) parts.push('Email: ' + val(form, 'correo'));
         if (val(form, 'mensaje')) parts.push(val(form, 'mensaje'));
       } else {
@@ -121,6 +130,7 @@
         if (val(form, 'cuartos')) parts.push('Cuartos: ' + val(form, 'cuartos'));
         if (val(form, 'estado')) parts.push('Hoy está: ' + val(form, 'estado'));
         if (val(form, 'interes')) parts.push('Me interesa: ' + val(form, 'interes'));
+        if (val(form, 'telefono')) parts.push('Teléfono: ' + val(form, 'telefono'));
         if (val(form, 'correo')) parts.push('Correo: ' + val(form, 'correo'));
         if (val(form, 'mensaje')) parts.push(val(form, 'mensaje'));
       }
