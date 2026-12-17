@@ -5,10 +5,19 @@
   var WA = '50379281377';
 
   // Medición (Google Analytics y píxel de Meta, cargados en el <head>)
+  // Cada evento lleva la campaña de origen (lead_source, lead_medium, lead_campaign, lead_content),
+  // porque GA a veces pierde la atribución de la sesión (por ejemplo, desde el navegador de Instagram o Facebook)
   function medir(evento, datos) {
     try {
-      if (window.gtag) gtag('event', evento, datos || {});
-      if (window.fbq) fbq('track', evento === 'generate_lead' ? 'Lead' : 'Contact', datos || {});
+      datos = Object.assign({}, datos || {});
+      if (ORIGEN.utm_source) {
+        datos.lead_source = ORIGEN.utm_source;
+        datos.lead_medium = ORIGEN.utm_medium || '';
+        datos.lead_campaign = ORIGEN.utm_campaign || '';
+        datos.lead_content = ORIGEN.utm_content || '';
+      }
+      if (window.gtag) gtag('event', evento, datos);
+      if (window.fbq) fbq('track', evento === 'generate_lead' ? 'Lead' : 'Contact', datos);
     } catch (e) {}
   }
   document.addEventListener('click', function (e) {
@@ -23,8 +32,10 @@
     ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
       if (q.get(k)) ORIGEN[k] = q.get(k).slice(0, 100);
     });
-    if (Object.keys(ORIGEN).length) sessionStorage.setItem('hom_origen', JSON.stringify(ORIGEN));
-    else ORIGEN = JSON.parse(sessionStorage.getItem('hom_origen') || '{}');
+    if (Object.keys(ORIGEN).length) {
+      sessionStorage.setItem('hom_origen', JSON.stringify(ORIGEN));
+      localStorage.setItem('hom_origen', JSON.stringify(ORIGEN));
+    } else ORIGEN = JSON.parse(sessionStorage.getItem('hom_origen') || localStorage.getItem('hom_origen') || '{}');
     if (!ORIGEN.utm_source && document.referrer && document.referrer.indexOf(location.host) === -1) {
       ORIGEN.referrer = document.referrer.slice(0, 200);
     }
