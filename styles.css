@@ -151,6 +151,9 @@
 .abroad .quote blockquote p { font-size: clamp(1.75rem, 1.5vw + 1rem, 2.5rem); }
 .quote figcaption { display: grid; gap: var(--space-2xs); font-size: var(--text-sm); }
 .quote figcaption span { color: var(--color-field-muted); }
+.quote figcaption.quote__who { display: flex; align-items: center; gap: var(--space-md); }
+.quote__who img { flex: none; width: 56px; height: 56px; border-radius: 50%; object-fit: cover; outline: 1px solid var(--color-field-rule); outline-offset: -1px; }
+.quote figcaption .quote__id { display: grid; gap: var(--space-2xs); color: inherit; }
 
 /* ---------- two paths: a switcher ---------- */
 .paths { padding-block: var(--section-gap) 0; }
