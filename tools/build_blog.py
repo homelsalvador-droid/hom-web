@@ -247,7 +247,6 @@ for a in ARTICULOS:
              {"@type": "ListItem", "position": 3, "name": x["titulo"], "item": url}]}]}
         cuerpo = x["cuerpo"] if lang == "en" else x["cuerpo"]
         body = f"""<main class="bwrap">
-  <div class="eyebrow"><a href="{L['blog']}">Blog</a> · {L['eyebrow']}</div>
   <h1>{x["titulo"]}</h1>
   <div class="bmeta"><img class="mini" src="{up}img/blog/christian-leones.jpg" alt="" width="32" height="32">{L['por']} Christian Leonés · {x["fecha_txt"]} · {x["lectura"]}{' de lectura' if lang == 'es' else ''}</div>
   <p class="blead">{x["lead"]}</p>

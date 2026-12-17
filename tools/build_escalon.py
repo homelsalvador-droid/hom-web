@@ -89,7 +89,6 @@ html = f"""<!doctype html>
 </nav>
 
 <header class="zhero">
-  <div class="eyebrow">Colonia Escalón · San Salvador</div>
   <h1>Administración de Airbnb en la Colonia Escalón<span class="dot">.</span></h1>
   <p>Ya gestionamos apartamentos en Vistas de Masferrer, Panorama Tower y Condominio 105. Nuestros apartamentos en la zona facturan más de <b>$28,000 al año</b>, 1.7 veces el promedio de Escalón Alta y casi el doble del promedio de Escalón Media.</p>
   <div class="ctas"><a class="btn wa" data-msg="Hola, tengo una propiedad en la Escalón y quiero mi análisis gratis.">Quiero mi análisis gratis →</a><a class="btn ghost" href="#mercado">Ver datos de la zona</a></div>
