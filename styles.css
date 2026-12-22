@@ -76,14 +76,15 @@
 .v-b .dd-txt { padding: var(--space-sm) var(--space-md) var(--space-md); }
 .v-b .dd-item:hover b { color: var(--color-accent); }
 /* Opción C: panel oscuro con flecha */
-.v-c .nav-dd__menu { min-width: 360px; padding: var(--space-xs) var(--space-lg); background: var(--color-field); outline: 0; }
-.v-c .dd-item { padding: var(--space-md) 0; align-items: center; }
+.v-c .nav-dd__menu { min-width: 240px; padding: var(--space-2xs) var(--space-md); background: var(--color-field); outline: 0; }
+.v-c .dd-item { padding: var(--space-sm) 0; align-items: center; }
 .v-c .dd-item + .dd-item { border-top: 1px solid rgba(249,245,237,.18); }
 .v-c .dd-ico { display: none; }
 .v-c .dd-txt { flex: 1; }
-.v-c .dd-txt b { color: var(--color-field-ink); font-size: var(--text-lg, 20px); }
+.v-c .dd-txt b { color: var(--color-field-ink); font-size: var(--text-md); }
+.v-c .dd-txt small { display: none; }
 .v-c .dd-txt small { color: color-mix(in oklab, var(--color-field-ink) 70%, transparent); }
-.v-c .dd-arr { display: block; color: var(--color-accent); font-size: 22px; transition: transform .2s; }
+.v-c .dd-arr { display: block; color: var(--color-accent); font-size: 18px; transition: transform .2s; }
 .v-c .dd-item:hover .dd-arr { transform: translateX(4px); }
 .head-cta { flex: none; }
 .head-in { gap: var(--space-sm); align-items: center; }
