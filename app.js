@@ -72,6 +72,31 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  // Enlaces internos: encuadrar el título de la sección justo debajo del menú
+  document.addEventListener('click', function (e) {
+    var l = e.target.closest('a[href^="#"]');
+    if (!l || l.getAttribute('href').length < 2) return;
+    var t = document.getElementById(l.getAttribute('href').slice(1));
+    if (!t) return;
+    var h = t.querySelector('h1, h2') || t;
+    if (t.getAttribute('role') === 'tabpanel') {
+      var tab = document.querySelector('[role="tab"][aria-controls="' + t.id + '"]');
+      if (tab) { tab.click(); h = tab.closest('[role="tablist"]') || tab; }
+    }
+    var pill = document.querySelector('.pill');
+    var off = (pill ? pill.getBoundingClientRect().bottom : 0) + 24;
+    e.preventDefault();
+    window.scrollTo({ top: h.getBoundingClientRect().top + window.pageYOffset - off, behavior: 'smooth' });
+    history.replaceState(null, '', l.getAttribute('href'));
+  });
+
+  // Menú desplegable "Programas"
+  document.querySelectorAll('.nav-dd').forEach(function (dd) {
+    var b = dd.querySelector('.nav-dd__btn');
+    b.addEventListener('click', function () { var o = dd.classList.toggle('open'); b.setAttribute('aria-expanded', o ? 'true' : 'false'); });
+    document.addEventListener('click', function (e) { if (!dd.contains(e.target)) { dd.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); } });
+  });
+
   // Mobile menu
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('nav');
