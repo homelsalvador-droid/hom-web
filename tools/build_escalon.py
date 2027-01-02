@@ -115,16 +115,16 @@ html = f"""<!doctype html>
       <tr><td>Masferrer Norte, solo 2 hab.</td><td>112</td><td>$76</td><td>62%</td><td>$16,434</td></tr>
       <tr class="us"><td>Masferrer 705 (2 hab.), gestionado por hōm</td><td>4.9 ★</td><td>$100</td><td>68%</td><td>$23,000</td></tr>
       <tr class="us"><td>Panorama A209, gestionado por hōm*</td><td>4.9 ★</td><td>$104</td><td>82%</td><td>$23,300</td></tr>
-      <tr class="us"><td>Panorama 306, gestionado por hōm</td><td>4.9 ★</td><td>$105</td><td>72%</td><td>$27,000</td></tr>
+      <tr class="us"><td>Panorama 306, gestionado por hōm</td><td>4.9 ★</td><td>$105</td><td>72%</td><td>$29,927</td></tr>
     </tbody>
   </table></div>
   <p class="zfair"><b>La comparación más justa:</b> un apartamento promedio de 2 habitaciones en Masferrer Norte factura <b>$16,434</b> al año. Masferrer 705, también de 2 habitaciones y en la misma zona, factura <b>$23,000</b> con hōm según la misma medición de AirDNA: <b>40% más</b>, con una tarifa por noche 31% más alta y más ocupación.</p>
-  <div class="zcmp" role="img" aria-label="Comparación de facturación anual: promedio de Escalón Alta, la sub-zona más alta, $16,648; Panorama 306 con hōm $28,200; Masferrer 705 con hōm $29,036">
-    <div class="zbar"><span>Promedio Escalón Alta</span><i style="width:57%"><em>$16,648</em></i></div>
-    <div class="zbar"><span>Panorama 306 con hōm</span><i class="o" style="width:97%"><em>$28,200</em></i></div>
-    <div class="zbar"><span>Masferrer 705 con hōm</span><i class="o" style="width:100%"><em>$29,036</em></i></div>
+  <div class="zcmp" role="img" aria-label="Comparación de facturación anual: promedio de Escalón Alta, la sub-zona más alta, $16,648; Panorama 306 con hōm $29,927; Masferrer 705 con hōm $29,036">
+    <div class="zbar"><span>Promedio Escalón Alta</span><i style="width:56%"><em>$16,648</em></i></div>
+    <div class="zbar"><span>Panorama 306 con hōm</span><i class="o" style="width:100%"><em>$29,927</em></i></div>
+    <div class="zbar"><span>Masferrer 705 con hōm</span><i class="o" style="width:97%"><em>$29,036</em></i></div>
   </div>
-  <p class="zsrc">Fuente del promedio: AirDNA, sub-mercados Escalón Alta, Media, Baja y Masferrer Norte, últimos 12 meses a noviembre de 2026. Las filas de hōm usan la misma medición de AirDNA. *Panorama A209 estuvo disponible 273 de los últimos 365 días. las barras muestran la facturación del primer año de cada propiedad según nuestros reportes.</p>
+  <p class="zsrc">Fuente del promedio: AirDNA, sub-mercados Escalón Alta, Media, Baja y Masferrer Norte, últimos 12 meses a noviembre de 2026. Las filas de hōm usan la misma medición de AirDNA. *Panorama A209 estuvo disponible 273 de los últimos 365 días. las barras muestran la facturación bruta según nuestros reportes: el primer año de Masferrer 705 y 2026 de Panorama 306 (con limpieza y antes de la comisión de Airbnb, según los estados financieros de hōm).</p>
 </section>
 
 <section class="cases" id="resultados">
